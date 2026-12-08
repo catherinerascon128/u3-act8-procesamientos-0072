@@ -26,7 +26,7 @@
 ![alt text](<frida kalo_5a_comparacion_recorte.jpg>)
 
 ## frida kalo recorte
-![alt text](image-1.png)
+![alt text](image-2.png)
 
 ## frida kalo redimensionada
 ![alt text](<frida kalo_6_redimensionada.jpg>)
